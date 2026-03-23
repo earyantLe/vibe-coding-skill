@@ -1,6 +1,7 @@
 ---
 name: vibe-coding-cn
 description: Vibe Coding 中文指南 - 通过与 AI 结对编程将想法变为现实的终极工作流程，包含胶水编程、Canvas 白板驱动开发、AI 蜂群协作、12 层语言要素等核心方法论
+license: MIT
 ---
 
 # Vibe Coding 指南 Skill
