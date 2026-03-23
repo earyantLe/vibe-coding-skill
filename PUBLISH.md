@@ -20,41 +20,41 @@
 
 **提交方式：**
 - 网站：https://skills.sh
-- 该网站是一个展示目录，通常需要联系网站管理员或通过 PR 添加
-- 备选：在 GitHub 上搜索 `skills.sh` 的开源仓库并提交 PR
+- GitHub: 搜索相关仓库提交 PR
 
-**备选方案：**
-由于 Skills.sh 可能需要人工审核，你可以：
-1. 在自己的 GitHub 仓库中托管 Skill
-2. 在社区中分享你的仓库链接
+**状态：** ⏳ 待提交
 
 ---
 
-### 2. GitHub 社区推广
+### 2. Awesome Claude Skills 列表
 
-#### Awesome Lists
-搜索并提交到以下类型的 Awesome 列表：
-- `awesome-claude-skills`
-- `awesome-claude-code`
-- `awesome-ai-prompts`
+提交到以下 Awesome 列表：
 
-**操作步骤：**
-1. 搜索：`gh search repos "awesome claude skills"`
-2. 找到相关仓库后，提交 PR 添加你的仓库链接
+#### ComposioHQ/awesome-claude-skills
+- **仓库**: https://github.com/ComposioHQ/awesome-claude-skills
+- **PR 要求**: 按照 CONTRIBUTING.md 创建 skill-name/ 目录和 SKILL.md
+- **状态**: ⏳ 待提交
 
-#### 相关主题标签
-在你的仓库中添加以下 topics：
-```bash
-gh repo edit --add-topic claude-skills
-gh repo edit --add-topic vibe-coding
-gh repo edit --add-topic ai-assistant
-gh repo edit --add-topic glue-coding
-gh repo edit --add-topic canvas-dev
-```
+#### hesreallyhim/awesome-claude-code
+- **仓库**: https://github.com/hesreallyhim/awesome-claude-code
+- **状态**: ⏳ 待提交
+
+#### travisvn/awesome-claude-skills
+- **仓库**: https://github.com/travisvn/awesome-claude-skills
+- **状态**: ⏳ 待提交
+
+**提交步骤：**
+1. Fork 目标仓库
+2. 按照要求创建 Skill 目录和 SKILL.md
+3. 在 README.md 中添加你的 Skill 链接
+4. 提交 PR
 
 ---
 
-### 3. 社交媒体与社区
+### 3. GitHub 社区推广
+
+#### 添加仓库主题标签
+✅ 已完成: claude-skills, vibe-coding, ai-assistant, glue-coding, canvas
 
 #### Twitter / X
 发布推文并标签：
